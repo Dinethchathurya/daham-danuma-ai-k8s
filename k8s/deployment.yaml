@@ -23,27 +23,27 @@ spec:
         workload: daham-danuma-ai
       automountServiceAccountToken: false
       containers:
-        - name: daham-danuma-ai
+      - name: daham-danuma-ai
           # Replace with your registry image and preferably an immutable tag/digest.
-          image: dinethchathurya/daham-danuma-ai:build-main-69fac0b90fe9-49617513026-1
-          imagePullPolicy: Always
-          ports:
-            - name: http
-              containerPort: 3000
-          resources:
-            requests:
-              cpu: 250m
-              memory: 256Mi
-            limits:
-              cpu: "1"
-              memory: 1Gi
-          startupProbe:
-            tcpSocket:
-              port: http
-            periodSeconds: 10
-            failureThreshold: 30
-          readinessProbe:
-            tcpSocket:
-              port: http
-            periodSeconds: 10
-            failureThreshold: 3
+        image: dinethchathurya/daham-danuma-ai:build-main-f633b4c10488-49625212928-1
+        imagePullPolicy: Always
+        ports:
+        - name: http
+          containerPort: 3000
+        resources:
+          requests:
+            cpu: 250m
+            memory: 256Mi
+          limits:
+            cpu: "1"
+            memory: 1Gi
+        startupProbe:
+          tcpSocket:
+            port: http
+          periodSeconds: 10
+          failureThreshold: 30
+        readinessProbe:
+          tcpSocket:
+            port: http
+          periodSeconds: 10
+          failureThreshold: 3
