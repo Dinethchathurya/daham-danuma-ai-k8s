@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: daham-danuma-ai
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: daham-danuma-ai
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
