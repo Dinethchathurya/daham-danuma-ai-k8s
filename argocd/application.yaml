@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     # Replace with the Git repository containing these files.
-    repoURL: https://github.com/YOUR_ORG/daham-danuma-ai-k8s.git
+    repoURL: https://github.com/dinethchathurya/daham-danuma-ai-k8s.git
     targetRevision: main
     path: k8s
   destination:
