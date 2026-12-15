@@ -25,7 +25,7 @@ spec:
       containers:
       - name: daham-danuma-ai
           # Replace with your registry image and preferably an immutable tag/digest.
-        image: dinethchathurya/daham-danuma-ai:build-main-137d9157c50e-49627145173-1
+        image: dinethchathurya/daham-danuma-ai:build-main-5774258baa4b-49633875800-1
         imagePullPolicy: Always
         ports:
         - name: http
